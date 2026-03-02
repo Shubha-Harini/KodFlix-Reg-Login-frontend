@@ -12,7 +12,7 @@ const Login = () => {
     e.preventDefault();
     setError('');
     try {
-      const response = await axios.post('https://kodflix-reglogin-backend.vercel.app/auth/login', {
+      const response = await axios.post('https://kodflix-reg-login-backend.vercel.app/auth/login', {
         username,
         password
       }, {
@@ -22,7 +22,7 @@ const Login = () => {
         // Redirect to external KodFlix Landing Page
         // Assuming user will set the specific domain, we'll keep a placeholder
         // or let the user know they can update this.
-        window.location.href = 'https://kod-flix-landing-page-eight.vercel.app/'; // IMPORTANT: Replace this with your actual hosted KodFlix LandingPage URL
+        window.location.href = 'https://kodflix-landing-page.vercel.app/'; // IMPORTANT: Replace this with your actual hosted KodFlix LandingPage URL
       }
     } catch (err) {
       setError(err.response?.data?.message || 'Login failed. Please try again.');

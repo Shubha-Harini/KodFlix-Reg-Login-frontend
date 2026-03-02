@@ -29,7 +29,7 @@ const Signup = () => {
     }
 
     try {
-      const response = await axios.post('https://kodflix-reglogin-backend.vercel.app/auth/register', {
+      const response = await axios.post('https://kodflix-reg-login-backend.vercel.app/auth/register', {
         username: formData.username,
         email: formData.email,
         phone: formData.phone,
