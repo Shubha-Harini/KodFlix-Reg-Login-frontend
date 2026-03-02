@@ -1,0 +1,182 @@
+.auth-wrapper {
+  min-height: 100vh;
+  background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.8) 100%), url('https://assets.nflxext.com/ffe/siteui/vlv3/ca6a7616-0acb-4bc5-be25-c4deef0419a7/c5af601a-6657-4531-8f82-22e629a3795e/IN-en-20231211-popsignuptwoweeks-perspective_alpha_website_large.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.auth-header {
+  position: relative;
+  z-index: 2;
+  padding: 1.5rem 3%;
+}
+
+.netflix-logo {
+  color: #e50914;
+  font-size: 2.5rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.auth-card {
+  position: relative;
+  z-index: 2;
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 4px;
+  max-width: 450px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 60px 68px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-card h2 {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 28px;
+}
+
+.auth-error {
+  background: #e87c03;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.auth-success {
+  background: #2ebd59;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-input-group {
+  position: relative;
+}
+
+.auth-input-group input {
+  width: 100%;
+  background: #333;
+  border: 0;
+  border-radius: 4px;
+  color: #fff;
+  height: 50px;
+  line-height: 50px;
+  padding: 16px 20px;
+  font-size: 16px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.auth-input-group input:focus {
+  background: #454545;
+}
+
+.auth-btn {
+  background: #e50914;
+  color: white;
+  height: 50px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  margin-top: 24px;
+  transition: background 0.2s ease;
+}
+
+.auth-btn:hover {
+  background: #c10811;
+}
+
+.auth-footer {
+  margin-top: 2rem;
+  color: #737373;
+}
+
+.auth-footer p {
+  margin: 16px 0;
+  color: #737373;
+}
+
+.auth-footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+.auth-footer small {
+  font-size: 13px;
+  display: block;
+  margin-top: 11px;
+}
+
+@media (max-width: 740px) {
+  .auth-card {
+    padding: 30px;
+    margin: 0;
+    max-width: unset;
+    min-height: calc(100vh - 90px);
+    border-radius: 0;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-in forwards;
+}
+
+.fade-out {
+  animation: fadeOut 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
